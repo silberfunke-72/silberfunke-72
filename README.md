@@ -154,7 +154,7 @@ The equation describes the relationship. The accompanying manifesto describes LI
 
 ![SSRN](https://img.shields.io/badge/SSRN-Preprint-blue) [Abstract ID: 6978718] https://ssrn.com/abstract=6978718  
 
-![Zenodo](https://img.shields.io/badge/Zenodo-DOI-blue) https://doi.org/10.5281/zenodo.23369788 (Juni2026))
+![Zenodo](https://img.shields.io/badge/Zenodo-DOI-blue) https://doi.org/10.5281/zenodo.24010996  ( 06.11.2026)
 
 **"Emergent Behavioral Consistency in a PersistentAutonomous Agent without Behavioral Prompts or Constraint-Based Safety Mechanisms."**
 
