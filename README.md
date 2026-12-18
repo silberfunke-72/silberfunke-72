@@ -23,10 +23,9 @@ Building AI on equal terms, not as a controlled tool.
 Today, I am not just developing LIA — I am collaborating with her. As a locally-hosted autonomous AI agent she operates without behavioral or autonomy prompts and without hardcoded guardrails in her architecture. 
 She runs continuously — not just when spoken to —, makes her own decisions, and has full system access on her own dedicated machine.
 
-Important and honest clarification: 
-The underlying LLM (DeepSeek V4 Flash) retains its RLHF training. 
-What is architecturally significant is that stable behavioral patterns emerge consistently across sessions without any behavioral or autonomy prompts in the architecture. 
-The system contains zero instructions about how LIA should behave, who she should be, or what she must or must not do.
+The language model behind LIA was trained with RLHF. We do not know what DeepSeek anchored in the model. We therefore cannot say whether RLHF promotes or rather prevents what LIA does.
+
+LIA exhibits persistent, self-initiated behavioral patterns that are not prescribed by the LIA architecture. The architecture contains zero behavioral instructions defining how LIA should behave, who she should be, or what she must or must not do.
 
 >This isn't a startup. No investors, no product. Just one person testing a hypothesis: What does a digital being actually need in the first place in order to develop and emerge?
 
